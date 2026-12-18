@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Threadline</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="head">
+    <div class="brand"><span class="mark"><i></i><i></i><i></i></span><span>threadline</span></div>
+    <a class="open-app" href="http://127.0.0.1:8766/app" target="_blank">Workspace ↗</a>
+  </header>
+  <main>
+    <div class="page-state"><span class="state-dot"></span><span id="page-label">Checking this conversation…</span></div>
+    <label class="label" for="folder-select">SAVE TO FOLDER</label>
+    <div class="select-row"><select id="folder-select" aria-label="Select a memory folder"></select><button id="new-folder" title="Create a folder" aria-label="Create a folder">+</button><button id="delete-folder" title="Delete selected folder" aria-label="Delete selected folder">×</button></div>
+    <div id="new-folder-row" class="new-folder-row" hidden><input id="new-folder-name" maxlength="48" placeholder="Folder name"><button id="create-folder">Create</button></div>
+    <label class="auto-row"><input id="auto-save" type="checkbox"><span class="toggle"></span><span><b>Auto-update this memory</b><small>Refresh after you pause chatting</small></span></label>
+    <button id="save-now" class="save-button"><span>Save / update conversation</span><span>↗</span></button>
+    <button id="insert-context" class="insert-button"><span>Send folder context to this chat</span><span>↗</span></button>
+    <p id="feedback" class="feedback" aria-live="polite"></p>
+    <div class="recent-header"><span>RECENT MEMORIES</span><a href="http://127.0.0.1:8766/app" target="_blank">See all ↗</a></div>
+    <div id="recent-list" class="recent-list"></div>
+    <div class="privacy"><span>⌑</span><span>Saved on this computer only</span></div>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

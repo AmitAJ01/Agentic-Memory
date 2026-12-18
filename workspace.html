@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your memory — Threadline</title>
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="workspace-page">
+  <header class="topbar workspace-topbar">
+    <a class="brand" href="/"><span class="brand-mark"><i></i><i></i><i></i></span><span>threadline</span></a>
+    <div class="workspace-top-actions"><span class="local-badge"><i></i> Local database</span><a href="/install">Extension setup ↗</a></div>
+  </header>
+  <main class="workspace">
+    <aside class="sidebar">
+      <div class="sidebar-top"><span class="eyebrow">YOUR SPACE</span><button id="new-folder" class="icon-button" aria-label="Create folder">+</button></div>
+      <div id="folder-list" class="folder-list"></div>
+      <div class="sidebar-bottom"><span class="privacy-lock">⌑</span><span>Saved only on this computer</span></div>
+    </aside>
+    <section class="memory-view">
+      <div class="workspace-heading">
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> YOUR AI MEMORY</p><h1 id="folder-title">All memories</h1><p id="folder-caption">A clear thread through your conversations.</p></div>
+        <button class="button button-primary compact" id="copy-folder">Copy folder context <span>↗</span></button>
+      </div>
+      <div id="memory-list" class="memory-list"></div>
+      <div id="empty-state" class="empty-state" hidden>
+        <span class="empty-symbol">▱</span><h2>Your next conversation starts here.</h2>
+        <p>Save a conversation from the Threadline extension. Its latest summary will appear here, ready for your next chat.</p>
+        <a href="/install" class="text-link">Set up the extension <span>↗</span></a>
+      </div>
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    </section>
+  </main>
+  <script src="/assets/workspace.js"></script>
+</body>
+</html>
